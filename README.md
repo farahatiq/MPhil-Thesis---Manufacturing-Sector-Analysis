@@ -1,8 +1,8 @@
 # MPhil-Thesis---Manufacturing-Sector-Analysis
 Analysis of firm and industry output across Pakistani cities using Census of Manufacturing Industries (CMI) data
 /*===========================================================================
-   PROJECT:    MPhil Thesis - Manufacturing Sector Analysis
-   AUTHOR:     [Your Name]
+PROJECT:    MPhil Thesis - Manufacturing Sector Analysis
+AUTHOR:     [Your Name]
    DATE:       2020
    PURPOSE:    Analysis of firm and industry output across Pakistani cities
                using Census of Manufacturing Industries (CMI) data
